@@ -1,0 +1,63 @@
+/* Estilo general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1f1c2c, #928DAB);
+    color: #fff;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenedor principal */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+}
+
+.contenedor {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    padding: 40px 60px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+/* Reloj digital */
+.reloj {
+    font-size: 6rem;
+    letter-spacing: 8px;
+    font-weight: bold;
+    color: #ffae00;
+    text-shadow: 0 0 15px rgba(255, 174, 0, 0.8);
+}
+
+/* Fecha */
+.fecha {
+    margin-top: 20px;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    color: #e0e0e0;
+    text-transform: capitalize;
+}
+
+/* Efecto de animación */
+@keyframes glow {
+    0% { text-shadow: 0 0 10px #ffae00; }
+    50% { text-shadow: 0 0 25px #ffae00, 0 0 50px #ffae00; }
+    100% { text-shadow: 0 0 10px #ffae00; }
+}
+
+.reloj span {
+    animation: glow 2s infinite alternate;
+}
